@@ -156,9 +156,8 @@ h2 { margin: 0 0 14px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.2; le
 .ticks { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 12px; }
 .ticks li { display: flex; gap: 10px; align-items: flex-start; color: #d5dbeb; font-size: 15px; }
 .ticks .ico { color: #7d95ff; width: 18px; height: 18px; margin-top: 4px; }
-.phone { justify-self: center; width: min(300px, 78%); border-radius: 38px; padding: 10px; background: #141a2c; border: 1px solid rgba(255, 255, 255, .14); box-shadow: var(--shadow-lg); position: relative; }
-.phone::before { content: ""; position: absolute; top: 18px; left: 50%; transform: translateX(-50%); width: 86px; height: 18px; border-radius: 999px; background: #0a0e1a; z-index: 2; }
-.phone img { border-radius: 30px; }
+.phone { justify-self: center; width: min(280px, 78%); border-radius: 34px; padding: 8px; background: #141a2c; border: 1px solid rgba(255, 255, 255, .14); box-shadow: var(--shadow-lg); position: relative; }
+.phone img { border-radius: 27px; }
 
 /* ---------- steps ---------- */
 .steps { list-style: none; margin: 0 0 34px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: step; }
