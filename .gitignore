@@ -2,4 +2,10 @@
 Thumbs.db
 *.tmp
 *.bak
-tools/__pycache__/
+__pycache__/
+*.pyc
+
+# Operational material stays on this machine only.
+/tools/
+/data/
+/.local/
