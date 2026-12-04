@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新日志 — Lumarcade</title>
+<meta name="description" content="Lumarcade 各版本的改动记录：视频预览、缩略图速度、私密空间、后台任务、安装包等。">
+<meta name="theme-color" content="#0d1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumarcade 更新日志">
+<meta property="og:description" content="Lumarcade 各版本的功能改进与修复记录。">
+<meta property="og:image" content="https://1lywmpokzfs.cn/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="canonical" href="https://1lywmpokzfs.cn/changelog.html">
+<meta property="og:url" content="https://1lywmpokzfs.cn/changelog.html">
+<link rel="alternate" hreflang="zh-CN" href="https://1lywmpokzfs.cn/changelog.html">
+<link rel="alternate" hreflang="en" href="https://1lywmpokzfs.cn/en/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://1lywmpokzfs.cn/changelog.html">
+<link rel="icon" href="favicon.png">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="assets/img/icon-128.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Lumarcade 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+      </span>
+      <span class="brand-name">Lumarcade</span>
+    </a>
+    <nav class="nav" data-nav aria-label="主导航">
+      <a href="index.html#features">功能</a>
+      <a href="index.html#screens">界面</a>
+      <a href="index.html#start">上手</a>
+      <a href="index.html#download">下载</a>
+      <a href="changelog.html" aria-current="page">更新日志</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="en/changelog.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
+        <svg class="ico"><use href="#i-github"/></svg>
+      </a>
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">
+        <svg class="ico"><use href="#i-download"/></svg> 下载
+      </a>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></symbol>
+</svg>
+
+<main id="main" class="log-page">
+  <div class="wrap">
+    <header class="log-head">
+      <p class="kicker">更新日志</p>
+      <h1>改了什么，一次说清</h1>
+      <p class="section-lede">这里记录 1.7.0 之后的改动。更早的 1.6.0.x 版本与每个版本的构建时间、校验值，都在 GitHub Releases 里。</p>
+      <div class="log-actions">
+        <a class="btn btn-primary" href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">在 GitHub 看完整历史 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="index.html#download">回到下载</a>
+      </div>
+    </header>
+
+    <section class="release-overview" id="releases" aria-labelledby="releases-title">
+      <div class="overview-head">
+        <div>
+          <p class="kicker">更新一览</p>
+          <h2 id="releases-title">从新到旧，一屏看完</h2>
+        </div>
+        <p>完成时间均为北京时间，文件大小指 ZIP 包。点版本号可跳到下方的详细说明；手机上可左右滑动表格查看完整列。</p>
+      </div>
+      <!-- releases-table:start -->
+      <div class="table-scroll" tabindex="0" role="region" aria-label="版本一览，可横向滚动">
+        <table class="release-table">
+          <thead>
+            <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
+          </thead>
+          <tbody>
+          <tr id="release-1.7.0.18" class="is-latest">
+            <td><a href="#v1-7-0-18">1.7.0.18</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-04T03:11:00+08:00">2026-12-04 03:11</time></td>
+            <td>269.6 MiB</td>
+            <td>批量移出图库；视频悬浮预览</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.17">
+            <td><a href="#v1-7-0-17">1.7.0.17</a></td>
+            <td><time datetime="2026-12-04T02:37:00+08:00">2026-12-04 02:37</time></td>
+            <td>269.6 MiB</td>
+            <td>修复视频悬浮预览；视频缩略图提速</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.17/librephotos-1.7.0.17-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.17/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.16">
+            <td><a href="#v1-7-0-16">1.7.0.16</a></td>
+            <td><time datetime="2026-12-04T02:14:00+08:00">2026-12-04 02:14</time></td>
+            <td>269.6 MiB</td>
+            <td>悬浮预览改为直接播放视频</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.16/librephotos-1.7.0.16-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.16/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.15">
+            <td><a href="#v1-7-0-15">1.7.0.15</a></td>
+            <td><time datetime="2026-12-04T00:33:00+08:00">2026-12-04 00:33</time></td>
+            <td>269.6 MiB</td>
+            <td>视频封面按索引寻址，扫描提速</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.15/librephotos-1.7.0.15-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.15/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.14">
+            <td><a href="#v1-7-0-14">1.7.0.14</a></td>
+            <td><time datetime="2026-12-03T23:12:00+08:00">2026-12-03 23:12</time></td>
+            <td>269.6 MiB</td>
+            <td>修复后台任务租约与超时</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.14/librephotos-1.7.0.14-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.14/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.13">
+            <td><a href="#v1-7-0-13">1.7.0.13</a></td>
+            <td><time datetime="2026-12-03T22:31:00+08:00">2026-12-03 22:31</time></td>
+            <td>269.6 MiB</td>
+            <td>修复后台任务租约与超时</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.13/librephotos-1.7.0.13-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.13/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.12">
+            <td><a href="#v1-7-0-12">1.7.0.12</a></td>
+            <td><time datetime="2026-12-02T20:15:00+08:00">2026-12-02 20:15</time></td>
+            <td>269.6 MiB</td>
+            <td>视频悬浮播放前 3 秒</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.12/librephotos-1.7.0.12-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.12/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.11">
+            <td><a href="#v1-7-0-11">1.7.0.11</a></td>
+            <td><time datetime="2026-12-02T19:43:00+08:00">2026-12-02 19:43</time></td>
+            <td>269.6 MiB</td>
+            <td>漫游改为大图与胶片条</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.11/librephotos-1.7.0.11-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.11/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.10">
+            <td><a href="#v1-7-0-10">1.7.0.10</a></td>
+            <td><time datetime="2026-12-02T06:37:00+08:00">2026-12-02 06:37</time></td>
+            <td>269.6 MiB</td>
+            <td>照片可移出图库并保留原文件</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.10/librephotos-1.7.0.10-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.10/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.09">
+            <td><a href="#v1-7-0-09">1.7.0.09</a></td>
+            <td><time datetime="2026-12-02T05:31:00+08:00">2026-12-02 05:31</time></td>
+            <td>269.6 MiB</td>
+            <td>私密空间独立口令与自动锁定</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.09/librephotos-1.7.0.09-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.09/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.08">
+            <td><a href="#v1-7-0-08">1.7.0.08</a></td>
+            <td><time datetime="2026-12-02T05:06:00+08:00">2026-12-02 05:06</time></td>
+            <td>269.6 MiB</td>
+            <td>启用 Lumarcade 品牌；手机漫游</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.08/librephotos-1.7.0.08-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.08/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.07">
+            <td><a href="#v1-7-0-07">1.7.0.07</a></td>
+            <td><time datetime="2026-12-02T04:44:00+08:00">2026-12-02 04:44</time></td>
+            <td>269.6 MiB</td>
+            <td>启用 Lumarcade 品牌；手机漫游</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.07/librephotos-1.7.0.07-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.07/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.06">
+            <td><a href="#v1-7-0-06">1.7.0.06</a></td>
+            <td><time datetime="2026-12-02T03:15:00+08:00">2026-12-02 03:15</time></td>
+            <td>269.6 MiB</td>
+            <td>启用 Lumarcade 品牌；手机漫游</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.06/librephotos-1.7.0.06-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.06/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.05">
+            <td><a href="#v1-7-0-05">1.7.0.05</a></td>
+            <td><time datetime="2026-12-02T02:43:00+08:00">2026-12-02 02:43</time></td>
+            <td>269.6 MiB</td>
+            <td>启用 Lumarcade 品牌；手机漫游</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.05/librephotos-1.7.0.05-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.05/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.04">
+            <td><a href="#v1-7-0-04">1.7.0.04</a></td>
+            <td><time datetime="2026-12-02T01:18:00+08:00">2026-12-02 01:18</time></td>
+            <td>269.4 MiB</td>
+            <td>升级上游 1.7.0；Windows 安装包</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.04/librephotos-1.7.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.03">
+            <td><a href="#v1-7-0-03">1.7.0.03</a></td>
+            <td><time datetime="2026-12-02T00:58:00+08:00">2026-12-02 00:58</time></td>
+            <td>269.4 MiB</td>
+            <td>升级上游 1.7.0；Windows 安装包</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.03/librephotos-1.7.0.03-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.03/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.02">
+            <td><a href="#v1-7-0-02">1.7.0.02</a></td>
+            <td><time datetime="2026-12-01T23:40:00+08:00">2026-12-01 23:40</time></td>
+            <td>268.6 MiB</td>
+            <td>升级上游 1.7.0；Windows 安装包</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.02/librephotos-1.7.0.02-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.02/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.01">
+            <td><a href="#v1-7-0-01">1.7.0.01</a></td>
+            <td><time datetime="2026-12-01T22:15:00+08:00">2026-12-01 22:15</time></td>
+            <td>268.6 MiB</td>
+            <td>升级上游 1.7.0；Windows 安装包</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.01/librephotos-1.7.0.01-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.01/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          </tbody>
+        </table>
+      <!-- releases-table:end -->
+    </section>
+
+    <ol class="log">
+      <li class="log-item" id="v1-7-0-18">
+        <div class="log-meta"><span class="ver">1.7.0.18</span><span class="tag tag-latest">最新</span></div>
+        <h2>可以批量把照片移出图库了</h2>
+        <ul>
+          <li>选中多张照片后，操作菜单里有「移出图库」，图库、相册、回收站都能用；文件留在原处，扫描会跳过。</li>
+          <li>在回收站里移出，照片同时离开回收站，不会两边都出现；想放回去，到「设置 → 界面 → 已移出图库」点「放回图库」。</li>
+          <li>视频悬浮预览：静止封面也会在鼠标停留时播放视频本身，播 3 秒回到第一帧。</li>
+          <li>安装包在用户名含中文的 Windows 上可能被拒（系统错误 5）；ZIP 版不受影响，建议优先使用 ZIP。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-17">
+        <div class="log-meta"><span class="ver">1.7.0.17</span></div>
+        <h2>视频悬浮预览修好了</h2>
+        <ul>
+          <li>网格里是静帧的视频方块也会挂上预览，停下即播、满 3 秒回第一帧、移开立即暂停。</li>
+          <li>方形视频缩略图的截帧流程已优化；新增 250 像素缩略图，减少手机端的缩略图流量（实际节省取决于照片构成与浏览方式）。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-16">
+        <div class="log-meta"><span class="ver">1.7.0.16</span></div>
+        <h2>预览改成直接播视频本身</h2>
+        <ul>
+          <li>之前预览去播一张 WebP 静帧，所以「不动也不报错」；现在鼠标停留约四分之一秒后静音播放原视频开头。</li>
+          <li>同时只有一段视频在播；触屏不触发；系统开启「减少动态效果」时不启动。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-15">
+        <div class="log-meta"><span class="ver">1.7.0.15</span></div>
+        <h2>视频缩略图快了很多</h2>
+        <ul>
+          <li>截封面不再从文件开头一路顺序解码，改为让 ffmpeg 按索引跳转到目标时间点；长视频的封面生成与扫描因此更快，实际耗时取决于编码、时长、磁盘与机器性能。</li>
+          <li>扫描和重新扫描视频明显变快，尤其是手机拍的长视频。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-13">
+        <span class="log-anchor" id="v1-7-0-14" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.13 / 1.7.0.14</span></div>
+        <h2>后台任务不再「卡住不动」</h2>
+        <ul>
+          <li>任务只在确实有进度时续期；三分钟没动就释放槽位。</li>
+          <li>单个任务最长运行 45 分钟，超过判为卡死，后面的任务继续跑。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-12">
+        <div class="log-meta"><span class="ver">1.7.0.12</span></div>
+        <h2>鼠标停在视频上会预览前 3 秒</h2>
+        <ul>
+          <li>停留约四分之一秒才开始，避免划过一排视频就一路播；只播三秒，移开立刻停。</li>
+          <li>不影响点击打开，手机上轻点仍然是打开。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-11">
+        <div class="log-meta"><span class="ver">1.7.0.11</span></div>
+        <h2>漫游页改成「大图 + 胶片条」</h2>
+        <ul>
+          <li>一次看一张大图，下面一排缩略图横向排列，点缩略图换图；大图可放大、翻页、拖动。</li>
+          <li>视频在放大后才真正播放，缩略图角上有播放标记。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-10">
+        <div class="log-meta"><span class="ver">1.7.0.10</span></div>
+        <h2>可以把照片移出图库，文件留在原处</h2>
+        <ul>
+          <li>移出后从图库、相册、搜索、回忆、漫游、地图与统计里消失，文件仍在磁盘原位。</li>
+          <li>「设置 → 界面 → 已移出图库」里能看列表、占用空间，并逐个放回。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-09">
+        <div class="log-meta"><span class="ver">1.7.0.09</span></div>
+        <h2>私密空间多了一道进入页</h2>
+        <ul>
+          <li>进入前要单独输口令，三分钟不操作自动锁上。</li>
+          <li>视频的方形缩略图不再空白；统计与分享页的中文补齐。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-05">
+        <span class="log-anchor" id="v1-7-0-06" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-07" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-08" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.05 – 1.7.0.08</span></div>
+        <h2>名字改成 Lumarcade，手机上能用漫游</h2>
+        <ul>
+          <li>侧边栏、界面标题、托盘统一用 Lumarcade 与新的图标。</li>
+          <li>手机上可以用漫游；图库页标题改为「项目」。</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-01">
+        <span class="log-anchor" id="v1-7-0-02" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-03" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-04" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.01 – 1.7.0.04</span></div>
+        <h2>底层升级到上游 1.7.0</h2>
+        <ul>
+          <li>本地定制全部保留：中文界面、局域网、视频暂停、私密空间、备份等。</li>
+          <li>新增 Windows 安装包；支持 HLS（.m3u8）播放列表；「今天的回忆」回到首页。</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </span>
+        <span class="brand-name">Lumarcade</span>
+      </a>
+      <p>LibrePhotos 的 Windows 本地定制版。<br>照片是你的，程序和代码也是开源的。</p>
+    </div>
+    <nav class="footer-links" aria-label="页脚">
+      <div>
+        <b>项目</b>
+        <a href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">全部版本</a>
+        <a href="changelog.html">更新日志</a>
+      </div>
+      <div>
+        <b>帮助</b>
+        <a href="index.html#start">快速上手</a>
+        <a href="index.html#faq">常见问题</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/issues" target="_blank" rel="noopener">问题反馈</a>
+      </div>
+      <div>
+        <b>关于</b>
+        <a href="https://github.com/LibrePhotos/librephotos" target="_blank" rel="noopener">上游 LibrePhotos</a>
+        <a href="https://docs.librephotos.com/" target="_blank" rel="noopener">上游文档</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/blob/main/LICENSE" target="_blank" rel="noopener">MIT 协议</a>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> Lumarcade · 基于 LibrePhotos（MIT）二次开发，非官方项目</p>
+    <p>页面截图使用程序生成的示例图片；本页不使用第三方统计与 Cookie。</p>
+  </div>
+</footer>
+</body>
+</html>

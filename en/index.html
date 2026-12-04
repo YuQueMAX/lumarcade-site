@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumarcade — Local Photo Library for Windows, Ready to Run</title>
+<meta name="description" content="Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract and run without Docker; photos, faces, search, and thumbnails stay on your own computer.">
+<meta name="theme-color" content="#0d1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumarcade — Local Photo Library for Windows">
+<meta property="og:description" content="A Windows photo and video library with a primarily Chinese interface, no Docker, and data that stays on your own computer.">
+<meta property="og:image" content="https://1lywmpokzfs.cn/assets/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<link rel="canonical" href="https://1lywmpokzfs.cn/en/">
+<meta property="og:url" content="https://1lywmpokzfs.cn/en/">
+<link rel="alternate" hreflang="en" href="https://1lywmpokzfs.cn/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://1lywmpokzfs.cn/">
+<link rel="alternate" hreflang="x-default" href="https://1lywmpokzfs.cn/">
+<link rel="icon" href="../favicon.png">
+<link rel="alternate icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/img/icon-128.png">
+<link rel="preload" as="image" href="../assets/img/timeline.webp">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.2 2.9 7.5 7 9 4.1-1.5 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 3.5 3.5L16 13l4 4"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-5.5 7-5.5s7 1.9 7 5.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="10.5" rx="2"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H6a2 2 0 0 0-2 2v9"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.6-1.3L21 2.8v8.7h-9.4V4.2ZM3 12.6h7.5v7.1L3 18.5v-5.9Zm8.6 0H21v8.6l-9.4-1.4v-7.2Z"/></symbol>
+</svg>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Lumarcade home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+      </span>
+      <span class="brand-name">Lumarcade</span>
+    </a>
+    <nav class="nav" data-nav aria-label="Main navigation">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#screens">Screenshots</a>
+      <a href="index.html#start">Get started</a>
+      <a href="index.html#download">Download</a>
+      <a href="changelog.html">Changelog</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="../index.html" hreflang="zh-CN" lang="zh-CN" aria-label="Switch to Chinese">中文</a>
+      <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
+        <svg class="ico"><use href="#i-github"/></svg>
+      </a>
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">
+        <svg class="ico"><use href="#i-download"/></svg> Download
+      </a>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Local Windows edition · <span data-release="version">1.7.0.18</span></p>
+      <h1>Your photos and videos,<br>on your own computer.</h1>
+      <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">
+          <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
+        </a>
+        <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
+      </div>
+      <p class="hero-meta">
+        <span data-release="size-human">269.6 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>Open source under MIT</span><span class="sep">·</span><span>No administrator rights required</span>
+      </p>
+    </div>
+    <div class="hero-visual">
+      <div class="browser">
+        <div class="browser-bar"><span class="b-dots"><i></i><i></i><i></i></span><span class="b-url">127.0.0.1:8000</span></div>
+        <img src="../assets/img/timeline.webp" width="1600" height="902" alt="Lumarcade library timeline, with the Chinese interface grouping photos and videos by date" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Highlights">
+  <div class="wrap facts-inner">
+    <div class="fact"><svg class="ico"><use href="#i-folder"/></svg><b>No Docker</b><span>One executable, ready after extraction</span></div>
+    <div class="fact"><svg class="ico"><use href="#i-shield"/></svg><b>Local data</b><span>Your photos do not pass through any server</span></div>
+    <div class="fact"><svg class="ico"><use href="#i-check"/></svg><b>Chinese-first UI</b><span>Main UI, tray menu, and errors localized</span></div>
+    <div class="fact"><svg class="ico"><use href="#i-cpu"/></svg><b>GPU acceleration</b><span>Uses a GPU when available; works without one too</span></div>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="kicker">Features</p>
+      <h2>Built for everyday use</h2>
+      <p class="section-lede">The official version is designed for servers and Docker enthusiasts. This edition fixes the Windows friction points, one by one.</p>
+    </header>
+
+    <div class="cards">
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-folder"/></svg></span>
+        <h3>Extract and run</h3>
+        <p>A single <code>librephotos.exe</code> bundles Python, FFmpeg, and the frontend. There is no Docker to install, nginx to configure, or database to manage; your data goes in a directory you choose.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-check"/></svg></span>
+        <h3>Main UI and errors localized in Chinese</h3>
+        <p>The main interface, tray menu, collection names, and common error messages are in Chinese, with terminology being unified. A few scattered strings remain in English and will be translated in later releases.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-video"/></svg></span>
+        <h3>Video-first playback</h3>
+        <p>Videos are paused by default, with a three-second hover preview and an adjustable cache limit. Large 4K files load progressively on demand instead of freezing as soon as they open.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-lock"/></svg></span>
+        <h3>Private Space</h3>
+        <p>Protected by a separate password and locked automatically after three minutes of inactivity. To be clear: it only hides files; it does not encrypt them. Anyone with access to the data directory can still read them.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-phone"/></svg></span>
+        <h3>Your album on your phone</h3>
+        <p>Connect from the same local network by entering the computer's address, then add the page to your home screen for a full-screen, app-like experience. 250-pixel thumbnails noticeably reduce mobile data use, depending on your library and browsing habits.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-cpu"/></svg></span>
+        <h3>GPU acceleration</h3>
+        <p>Execution providers are selected automatically in CUDA → CPU order. If the CUDA runtime is installed, the GPU is used; otherwise Lumarcade falls back to the CPU rather than failing to start because of a driver mismatch.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-db"/></svg></span>
+        <h3>Backups you do not have to remember</h3>
+        <p>Back up the database from the tray menu with one click. There is also an automatic daily backup that keeps only the three most recent copies, and you can automatically copy a backup to a USB drive or synchronized folder.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+        <h3>Organizing tools included</h3>
+        <p>Large-file detection, duplicates, items removed from the library, and the face-naming queue are all there for people with large photo collections—no command-line digging required.</p>
+      </article>
+      <article class="card">
+        <span class="card-ico"><svg class="ico"><use href="#i-clock"/></svg></span>
+        <h3>You decide when to upgrade</h3>
+        <p>This local edition does not follow official automatic updates, preventing an upgrade from overwriting Chinese translations and local changes. When you are ready, upgrade manually by replacing the program directory.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="screens" class="section section-alt">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="kicker">Screenshots</p>
+      <h2>See it in action</h2>
+      <p class="section-lede">These screenshots show the running program. The library contains programmatically generated sample images and is unrelated to anyone's personal photo collection.</p>
+    </header>
+
+    <div class="shots">
+      <figure class="shot shot-wide">
+        <button class="shot-btn" type="button" data-zoom="../assets/img/timeline.webp" data-caption="Library — a timeline grouped by date">
+          <img src="../assets/img/timeline.webp" width="1600" height="902" alt="Library timeline interface" loading="lazy">
+        </button>
+        <figcaption><b>Library</b><span>Photos and videos are grouped by date and mixed together, so you can see what was captured on each day at a glance.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" data-zoom="../assets/img/settings.webp" data-caption="Settings — scanning, metadata, faces, and video">
+          <img src="../assets/img/settings.webp" width="1600" height="1000" alt="Chinese settings page" loading="lazy">
+        </button>
+        <figcaption><b>Settings</b><span>Scanning, metadata, faces, and video playback, with Chinese explanations beneath each option.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" data-zoom="../assets/img/vault.webp" data-caption="Private Space — a separate password with automatic locking after inactivity">
+          <img src="../assets/img/vault.webp" width="1600" height="1000" alt="Private Space page" loading="lazy">
+        </button>
+        <figcaption><b>Private Space</b><span>Set a separate password to keep these files out of the main library view.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section mobile-band">
+  <div class="wrap mobile-grid">
+    <div class="mobile-copy">
+      <p class="kicker kicker-light">Mobile</p>
+      <h2>Browse your albums on your phone without installing an app</h2>
+      <p>Connect your phone to the same Wi-Fi network and enter the computer's local address in the browser. Add the page to your home screen and it opens full screen, just like a native app.</p>
+      <ul class="ticks">
+        <li><svg class="ico"><use href="#i-check"/></svg> Direct local-network access, with no cloud relay</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> 250-pixel thumbnails reduce mobile data use</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Away from home, use a Tailscale network instead of opening router ports</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Remote backup: select photos, detect duplicates, and upload only new files</li>
+      </ul>
+    </div>
+    <div class="phone">
+      <img src="../assets/img/timeline-mobile.webp" width="1170" height="1515" alt="Library interface on a mobile phone" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="start" class="section">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="kicker">Get started</p>
+      <h2>Three steps, about ten minutes</h2>
+      <p class="section-lede">You do not need the command line. If you are comfortable with it, the optional parameters are listed below.</p>
+    </header>
+
+    <ol class="steps">
+      <li>
+        <span class="step-num">1</span>
+        <h3>Download and extract</h3>
+        <p>Extract the ZIP to a path that contains no Chinese characters, such as a <code>Lumarcade</code> folder on your drive. Keep the program directory separate from the data directory so upgrades only replace program files.</p>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <h3>Double-click to run</h3>
+        <p>Double-click <code>librephotos.exe</code>. Once the tray icon appears, your browser opens automatically at <code>http://127.0.0.1:8000</code>.</p>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <h3>Choose a folder to scan</h3>
+        <p>On first launch, create an administrator account, then choose a scan directory under Settings → Library. Leave the rest to Lumarcade; you can keep using it while scanning is in progress.</p>
+      </li>
+    </ol>
+
+    <div class="code-card">
+      <div class="code-head"><span>Choose your own data directory and port</span><button class="copy-btn" type="button" data-copy="librephotos.exe --data-dir DATA_DIR run --host 0.0.0.0 --no-browser" data-copy-label="Copied"><svg class="ico"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+      <pre><code>librephotos.exe --data-dir DATA_DIR run --host 0.0.0.0 --no-browser</code></pre>
+      <p class="code-note">Replace <code>DATA_DIR</code> with the location where you want to store data. <code>--host 0.0.0.0</code> lets phones connect; <code>--data-dir</code> specifies where the database, thumbnails, and logs are stored. Copy that directory when moving to another computer to take the library data with you.</p>
+    </div>
+
+    <div class="req-grid">
+      <div class="req"><b>System</b><span>Windows 10 / 11, 64-bit</span></div>
+      <div class="req"><b>Memory</b><span>4 GB minimum; 8 GB or more recommended for large libraries</span></div>
+      <div class="req"><b>Disk</b><span>About 1.7 GB after extraction; thumbnails require additional space depending on library size</span></div>
+      <div class="req"><b>Graphics</b><span>Optional. The GPU is used only with the CUDA runtime installed; otherwise Lumarcade uses the CPU</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section section-alt">
+  <div class="wrap download-grid">
+    <div class="dl-copy">
+      <p class="kicker">Download</p>
+      <h2>Latest version <span data-release="version">1.7.0.18</span></h2>
+      <p class="section-lede" data-release="lede">You can now select multiple photos at once when removing them from the library. Videos also preview when you hover over them in the grid.</p>
+      <ul class="dl-notes" data-release="highlights">
+        <li>Bulk Remove from library works in Library, Albums, and Recycle Bin while leaving the files in their original locations</li>
+        <li>Fixed hover preview for videos: clips with a static placeholder frame now play the video itself</li>
+        <li>The installer may be rejected under a Windows username containing Chinese characters; the ZIP edition is unaffected, so using the ZIP is recommended</li>
+      </ul>
+      <div class="dl-actions">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">269.6 MiB</span>)
+        </a>
+        <a class="btn btn-ghost" href="changelog.html#releases">Release overview <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">All releases <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="dl-card">
+      <div class="dl-row"><span>Version</span><b data-release="version">1.7.0.18</b></div>
+      <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-04 03:11</b></div>
+      <div class="dl-row"><span>File size</span><b><span data-release="bytes">282,727,713</span> bytes</b></div>
+      <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
+      <div class="dl-sha">
+        <span>SHA256</span>
+        <code data-sha data-release="sha256">b0af612b7c2c07419cdc45790e65213c43ebbfd3bd245ef4bfc860c7677ccb7d</code>
+        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="b0af612b7c2c07419cdc45790e65213c43ebbfd3bd245ef4bfc860c7677ccb7d" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+      </div>
+      <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap faq-wrap">
+    <header class="section-head">
+      <p class="kicker">FAQ</p>
+      <h2>Questions you may have</h2>
+    </header>
+    <div class="faq">
+      <details>
+        <summary>How is this related to the official LibrePhotos project?</summary>
+        <p>LibrePhotos (MIT) is the upstream project. This version is a local Windows adaptation built on top of it, with a primarily Chinese interface, packaging into a single executable, and a set of changes related to video and local-network use. It is not an official distribution. Please report problems in this project's repository.</p>
+      </details>
+      <details>
+        <summary>Do I need Docker, Python, or a separate database?</summary>
+        <p>No. The program includes its own runtime environment, and the database is file-based SQLite stored with your data directory. Extract the archive and double-click; that is all it takes.</p>
+      </details>
+      <details>
+        <summary>Will my photos be uploaded?</summary>
+        <p>No. Scanning, thumbnails, face recognition, and semantic search all run locally, and the program does not send your photos to any server. The only network activity is checking for updates, and this local edition has official automatic updates disabled by default.</p>
+      </details>
+      <details>
+        <summary>Where is my data stored, and how do I move it to another computer?</summary>
+        <p>By default, data is stored in <code>%LOCALAPPDATA%\LibrePhotos</code>. You can use <code>--data-dir</code> to choose another drive. This directory contains the database, thumbnails, and logs; your original files remain in your own folders. When moving to another computer, copy both the data directory and your original-photo directories, then scan again.</p>
+      </details>
+      <details>
+        <summary>How do I connect from my phone, and can I use it outside my home network?</summary>
+        <p>On the same Wi-Fi network, open the computer's local address with port 8000. The Access methods card in Settings shows the complete address. For access while away from home, Tailscale is recommended. It creates a private network without port forwarding and does not require you to apply for a certificate.</p>
+      </details>
+      <details>
+        <summary>How do I upgrade, and will I lose data?</summary>
+        <p>Download the new version and extract it to a new program directory. Exit the old program and start the new one from the new directory, leaving the data directory untouched; the database migrates automatically. Before upgrading, it is a good idea to click Back up database in the tray menu.</p>
+      </details>
+      <details>
+        <summary>Why does the installer fail with a Chinese Windows username?</summary>
+        <p>On machines whose username contains Chinese characters and which have redirection protection enabled, Windows may deny the installer's attempt to create directories (error 5). This is a Windows limitation rather than a program defect. Change the installation path to one without Chinese characters, or use the ZIP edition directly.</p>
+      </details>
+      <details>
+        <summary>Why are some parts of the interface still in English?</summary>
+        <p>Some translations are still being completed. The main interface, tray menu, errors, and collection names are already covered; remaining scattered strings will be translated in future releases.</p>
+      </details>
+      <details>
+        <summary>Which formats are supported?</summary>
+        <p>Common photo and video formats can be scanned, including JPG, PNG, WebP, GIF, MP4, and MOV. Whether a video can play directly in the browser depends on its codec. RAW files can be imported and previewed; specific format support follows upstream.</p>
+      </details>
+      <details>
+        <summary>Is it free, and can I modify it myself?</summary>
+        <p>Yes. It is free and released under the MIT license, consistent with upstream. You can compile it yourself, change the interface, or remove features you do not need. When redistributing it, retain the copyright notice.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </span>
+        <span class="brand-name">Lumarcade</span>
+      </a>
+      <p>A local Windows adaptation of LibrePhotos.<br>Your photos are yours, and the program and code are open source too.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <div>
+        <b>Project</b>
+        <a href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener">GitHub repository</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">All releases</a>
+        <a href="changelog.html">Changelog</a>
+      </div>
+      <div>
+        <b>Help</b>
+        <a href="index.html#start">Quick start</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/issues" target="_blank" rel="noopener">Report an issue</a>
+      </div>
+      <div>
+        <b>About</b>
+        <a href="https://github.com/LibrePhotos/librephotos" target="_blank" rel="noopener">Upstream LibrePhotos</a>
+        <a href="https://docs.librephotos.com/" target="_blank" rel="noopener">Upstream documentation</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/blob/main/LICENSE" target="_blank" rel="noopener">MIT license</a>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> Lumarcade · Based on LibrePhotos (MIT). Unofficial project.</p>
+    <p>Screenshots use programmatically generated sample images. This page does not use third-party analytics or cookies.</p>
+  </div>
+</footer>
+
+<div class="lightbox" data-lightbox hidden>
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close">
+    <svg class="ico"><use href="#i-close"/></svg>
+  </button>
+  <figure>
+    <img data-lightbox-img alt="">
+    <figcaption data-lightbox-cap></figcaption>
+  </figure>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog — Lumarcade</title>
+<meta name="description" content="Changes in each Lumarcade release: video previews, thumbnail speed, Private Space, background tasks, installation packages, and more.">
+<meta name="theme-color" content="#0d1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumarcade Changelog">
+<meta property="og:description" content="Release notes for the local Windows edition of Lumarcade.">
+<meta property="og:image" content="https://1lywmpokzfs.cn/assets/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<link rel="canonical" href="https://1lywmpokzfs.cn/en/changelog.html">
+<meta property="og:url" content="https://1lywmpokzfs.cn/en/changelog.html">
+<link rel="alternate" hreflang="en" href="https://1lywmpokzfs.cn/en/changelog.html">
+<link rel="alternate" hreflang="zh-CN" href="https://1lywmpokzfs.cn/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://1lywmpokzfs.cn/changelog.html">
+<link rel="icon" href="../favicon.png">
+<link rel="alternate icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/img/icon-128.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Lumarcade home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+      </span>
+      <span class="brand-name">Lumarcade</span>
+    </a>
+    <nav class="nav" data-nav aria-label="Main navigation">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#screens">Screenshots</a>
+      <a href="index.html#start">Get started</a>
+      <a href="index.html#download">Download</a>
+      <a href="changelog.html" aria-current="page">Changelog</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="../changelog.html" hreflang="zh-CN" lang="zh-CN" aria-label="Switch to Chinese">中文</a>
+      <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
+        <svg class="ico"><use href="#i-github"/></svg>
+      </a>
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">
+        <svg class="ico"><use href="#i-download"/></svg> Download
+      </a>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></symbol>
+</svg>
+
+<main id="main" class="log-page">
+  <div class="wrap">
+    <header class="log-head">
+      <p class="kicker">Changelog</p>
+      <h1>What changed, clearly explained</h1>
+      <p class="section-lede">This page records changes after 1.7.0. Earlier 1.6.0.x releases, along with each release's build time and checksum, are available on GitHub Releases.</p>
+      <p class="code-note">This is an English translation of the Chinese changelog. The <a href="../changelog.html" hreflang="zh-CN" lang="zh-CN">Chinese changelog</a> is the authoritative version.</p>
+      <div class="log-actions">
+        <a class="btn btn-primary" href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">View full history on GitHub <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="index.html#download">Back to download</a>
+      </div>
+    </header>
+
+    <section class="release-overview" id="releases" aria-labelledby="releases-title">
+      <div class="overview-head">
+        <div>
+          <p class="kicker">Release overview</p>
+          <h2 id="releases-title">Every 1.7.0 release at a glance</h2>
+        </div>
+        <p>Completion times are Beijing time; sizes refer to the ZIP archive. Select a version to read its detailed notes below. On a phone, swipe the table horizontally to see every column.</p>
+      </div>
+      <!-- releases-table:start -->
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Release overview, scroll horizontally">
+        <table class="release-table">
+          <thead>
+            <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
+          </thead>
+          <tbody>
+          <tr id="release-1.7.0.18" class="is-latest">
+            <td><a href="#v1-7-0-18">1.7.0.18</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-04T03:11:00+08:00">2026-12-04 03:11</time></td>
+            <td>269.6 MiB</td>
+            <td>Bulk removal from library; video hover previews</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/librephotos-1.7.0.18-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.18/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.17">
+            <td><a href="#v1-7-0-17">1.7.0.17</a></td>
+            <td><time datetime="2026-12-04T02:37:00+08:00">2026-12-04 02:37</time></td>
+            <td>269.6 MiB</td>
+            <td>Fixed video hover previews; faster video thumbnails</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.17/librephotos-1.7.0.17-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.17/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.16">
+            <td><a href="#v1-7-0-16">1.7.0.16</a></td>
+            <td><time datetime="2026-12-04T02:14:00+08:00">2026-12-04 02:14</time></td>
+            <td>269.6 MiB</td>
+            <td>Hover previews now play the video directly</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.16/librephotos-1.7.0.16-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.16/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.15">
+            <td><a href="#v1-7-0-15">1.7.0.15</a></td>
+            <td><time datetime="2026-12-04T00:33:00+08:00">2026-12-04 00:33</time></td>
+            <td>269.6 MiB</td>
+            <td>Indexed video frame seeking; faster scans</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.15/librephotos-1.7.0.15-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.15/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.14">
+            <td><a href="#v1-7-0-14">1.7.0.14</a></td>
+            <td><time datetime="2026-12-03T23:12:00+08:00">2026-12-03 23:12</time></td>
+            <td>269.6 MiB</td>
+            <td>Fixed background-task leases and timeouts</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.14/librephotos-1.7.0.14-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.14/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.13">
+            <td><a href="#v1-7-0-13">1.7.0.13</a></td>
+            <td><time datetime="2026-12-03T22:31:00+08:00">2026-12-03 22:31</time></td>
+            <td>269.6 MiB</td>
+            <td>Fixed background-task leases and timeouts</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.13/librephotos-1.7.0.13-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.13/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.12">
+            <td><a href="#v1-7-0-12">1.7.0.12</a></td>
+            <td><time datetime="2026-12-02T20:15:00+08:00">2026-12-02 20:15</time></td>
+            <td>269.6 MiB</td>
+            <td>Hover to preview the first three seconds of videos</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.12/librephotos-1.7.0.12-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.12/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.11">
+            <td><a href="#v1-7-0-11">1.7.0.11</a></td>
+            <td><time datetime="2026-12-02T19:43:00+08:00">2026-12-02 19:43</time></td>
+            <td>269.6 MiB</td>
+            <td>Immersive viewer with a large image and filmstrip</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.11/librephotos-1.7.0.11-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.11/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.10">
+            <td><a href="#v1-7-0-10">1.7.0.10</a></td>
+            <td><time datetime="2026-12-02T06:37:00+08:00">2026-12-02 06:37</time></td>
+            <td>269.6 MiB</td>
+            <td>Remove photos from the library while keeping original files</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.10/librephotos-1.7.0.10-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.10/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.09">
+            <td><a href="#v1-7-0-09">1.7.0.09</a></td>
+            <td><time datetime="2026-12-02T05:31:00+08:00">2026-12-02 05:31</time></td>
+            <td>269.6 MiB</td>
+            <td>Separate Private Space passphrase and auto-lock</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.09/librephotos-1.7.0.09-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.09/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.08">
+            <td><a href="#v1-7-0-08">1.7.0.08</a></td>
+            <td><time datetime="2026-12-02T05:06:00+08:00">2026-12-02 05:06</time></td>
+            <td>269.6 MiB</td>
+            <td>Lumarcade branding; mobile immersive view</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.08/librephotos-1.7.0.08-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.08/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.07">
+            <td><a href="#v1-7-0-07">1.7.0.07</a></td>
+            <td><time datetime="2026-12-02T04:44:00+08:00">2026-12-02 04:44</time></td>
+            <td>269.6 MiB</td>
+            <td>Lumarcade branding; mobile immersive view</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.07/librephotos-1.7.0.07-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.07/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.06">
+            <td><a href="#v1-7-0-06">1.7.0.06</a></td>
+            <td><time datetime="2026-12-02T03:15:00+08:00">2026-12-02 03:15</time></td>
+            <td>269.6 MiB</td>
+            <td>Lumarcade branding; mobile immersive view</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.06/librephotos-1.7.0.06-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.06/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.05">
+            <td><a href="#v1-7-0-05">1.7.0.05</a></td>
+            <td><time datetime="2026-12-02T02:43:00+08:00">2026-12-02 02:43</time></td>
+            <td>269.6 MiB</td>
+            <td>Lumarcade branding; mobile immersive view</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.05/librephotos-1.7.0.05-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.05/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.04">
+            <td><a href="#v1-7-0-04">1.7.0.04</a></td>
+            <td><time datetime="2026-12-02T01:18:00+08:00">2026-12-02 01:18</time></td>
+            <td>269.4 MiB</td>
+            <td>Upstream 1.7.0; Windows installer</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.04/librephotos-1.7.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.03">
+            <td><a href="#v1-7-0-03">1.7.0.03</a></td>
+            <td><time datetime="2026-12-02T00:58:00+08:00">2026-12-02 00:58</time></td>
+            <td>269.4 MiB</td>
+            <td>Upstream 1.7.0; Windows installer</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.03/librephotos-1.7.0.03-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.03/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.02">
+            <td><a href="#v1-7-0-02">1.7.0.02</a></td>
+            <td><time datetime="2026-12-01T23:40:00+08:00">2026-12-01 23:40</time></td>
+            <td>268.6 MiB</td>
+            <td>Upstream 1.7.0; Windows installer</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.02/librephotos-1.7.0.02-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.02/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.01">
+            <td><a href="#v1-7-0-01">1.7.0.01</a></td>
+            <td><time datetime="2026-12-01T22:15:00+08:00">2026-12-01 22:15</time></td>
+            <td>268.6 MiB</td>
+            <td>Upstream 1.7.0; Windows installer</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.01/librephotos-1.7.0.01-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.01/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          </tbody>
+        </table>
+      <!-- releases-table:end -->
+    </section>
+
+    <ol class="log">
+      <li class="log-item" id="v1-7-0-18">
+        <div class="log-meta"><span class="ver">1.7.0.18</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Photos can now be removed from the library in bulk</h2>
+        <ul>
+          <li>After selecting multiple photos, choose Remove from library in the actions menu. This works in Library, Albums, and Recycle Bin. The files remain in their original locations, and scans skip them.</li>
+          <li>When removed in Recycle Bin, photos also leave Recycle Bin so they do not appear in both places. To restore them, go to Settings → Interface → Removed from library and choose Return to library.</li>
+          <li>Video hover previews: even videos with a static placeholder frame play the video itself when hovered, then return to the first frame after three seconds.</li>
+          <li>The installer may be rejected on Windows when the username contains Chinese characters (system error 5). The ZIP edition is unaffected and is the recommended option.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-17">
+        <div class="log-meta"><span class="ver">1.7.0.17</span></div>
+        <h2>Fixed video hover previews</h2>
+        <ul>
+          <li>Video tiles with static frames now receive previews too. Playback starts on hover, returns to the first frame after three seconds, and pauses immediately when the pointer leaves.</li>
+          <li>Square video-thumbnail frame extraction has been optimized. Added 250-pixel thumbnails to reduce thumbnail traffic on mobile devices; actual savings depend on the photos and browsing habits.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-16">
+        <div class="log-meta"><span class="ver">1.7.0.16</span></div>
+        <h2>Previews now play the video itself directly</h2>
+        <ul>
+          <li>Previously, previews played a static WebP image, so “nothing moved and no error appeared.” After the pointer has hovered for about a quarter of a second, the beginning of the original video now plays muted.</li>
+          <li>Only one video plays at a time. Previews do not start on touch screens or when the system's “reduce motion” setting is enabled.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-15">
+        <div class="log-meta"><span class="ver">1.7.0.15</span></div>
+        <h2>Video thumbnails are much faster</h2>
+        <ul>
+          <li>Cover-frame extraction no longer decodes sequentially from the beginning of the file; FFmpeg now seeks by index to the target timestamp. Cover generation and scans are faster for long videos, with actual time depending on codec, duration, disk, and machine performance.</li>
+          <li>Scanning and rescanning videos is noticeably faster, especially for long videos recorded on phones.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-13">
+        <span class="log-anchor" id="v1-7-0-14" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.13 / 1.7.0.14</span></div>
+        <h2>Background tasks no longer appear stuck</h2>
+        <ul>
+          <li>A task's lease is renewed only when it is actually making progress. If there is no progress for three minutes, its slot is released.</li>
+          <li>A single task can run for at most 45 minutes; beyond that it is considered stuck, and subsequent tasks continue running.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-12">
+        <div class="log-meta"><span class="ver">1.7.0.12</span></div>
+        <h2>Hover over a video to preview its first three seconds</h2>
+        <ul>
+          <li>Playback starts only after about a quarter-second hover, avoiding a burst of previews while moving across a row of videos. It plays for only three seconds and stops immediately when the pointer leaves.</li>
+          <li>Clicking to open is unaffected; a tap on mobile still opens the video.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-11">
+        <div class="log-meta"><span class="ver">1.7.0.11</span></div>
+        <h2>Immersive viewer switched to a large image plus filmstrip</h2>
+        <ul>
+          <li>View one large image at a time, with a horizontal row of thumbnails below. Click a thumbnail to change the image; the large image supports zooming, paging, and dragging.</li>
+          <li>Videos start playing only after being zoomed in, and a playback marker appears on the thumbnail corner.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-10">
+        <div class="log-meta"><span class="ver">1.7.0.10</span></div>
+        <h2>Remove photos from the library while keeping files in place</h2>
+        <ul>
+          <li>After removal, items disappear from Library, Albums, Search, Memories, Immersive view, Map, and Statistics, while the files remain in their original locations on disk.</li>
+          <li>Settings → Interface → Removed from library shows the list and space used, and lets you restore items one by one.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-09">
+        <div class="log-meta"><span class="ver">1.7.0.09</span></div>
+        <h2>Private Space gains an entry screen</h2>
+        <ul>
+          <li>A separate password is required before entry, and the space locks automatically after three minutes of inactivity.</li>
+          <li>Square video thumbnails are no longer blank; Chinese translations on the Statistics and Share pages are completed.</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-05">
+        <span class="log-anchor" id="v1-7-0-06" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-07" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-08" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.05 – 1.7.0.08</span></div>
+        <h2>Renamed to Lumarcade; Immersive view works on phones</h2>
+        <ul>
+          <li>The sidebar, window titles, and tray now consistently use Lumarcade and the new icon.</li>
+          <li>Immersive view is available on phones; the Library page title was changed to “Items.”</li>
+        </ul>
+      </li>
+      <li class="log-item" id="v1-7-0-01">
+        <span class="log-anchor" id="v1-7-0-02" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-03" aria-hidden="true"></span>
+        <span class="log-anchor" id="v1-7-0-04" aria-hidden="true"></span>
+        <div class="log-meta"><span class="ver">1.7.0.01 – 1.7.0.04</span></div>
+        <h2>Upgraded underlying code to upstream 1.7.0</h2>
+        <ul>
+          <li>All local customizations were retained: Chinese interface, local-network access, paused videos, Private Space, backups, and more.</li>
+          <li>Added the Windows installer, HLS (.m3u8) playlist support, and the return of “Memories from this day” to the home page.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect x="16" y="2.8" width="18.6" height="18.6" transform="rotate(45 16 2.8)" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16" y="7.4" width="12.1" height="12.1" transform="rotate(45 16 7.4)" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </span>
+        <span class="brand-name">Lumarcade</span>
+      </a>
+      <p>A local Windows adaptation of LibrePhotos.<br>Your photos are yours, and the program and code are open source too.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <div>
+        <b>Project</b>
+        <a href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener">GitHub repository</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">All releases</a>
+        <a href="changelog.html">Changelog</a>
+      </div>
+      <div>
+        <b>Help</b>
+        <a href="index.html#start">Quick start</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/issues" target="_blank" rel="noopener">Report an issue</a>
+      </div>
+      <div>
+        <b>About</b>
+        <a href="https://github.com/LibrePhotos/librephotos" target="_blank" rel="noopener">Upstream LibrePhotos</a>
+        <a href="https://docs.librephotos.com/" target="_blank" rel="noopener">Upstream documentation</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/blob/main/LICENSE" target="_blank" rel="noopener">MIT license</a>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> Lumarcade · Based on LibrePhotos (MIT). Unofficial project.</p>
+    <p>Screenshots use programmatically generated sample images. This page does not use third-party analytics or cookies.</p>
+  </div>
+</footer>
+</body>
+</html>
