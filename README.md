@@ -26,7 +26,7 @@ python -m http.server 8090 --bind 127.0.0.1
 
 1. 将本目录推送到公开仓库 `YuQueMAX/lumarcade-site` 的 `main` 分支根目录。
 2. 在仓库 **Settings → Pages** 中选择 **Deploy from a branch**，分支为 `main`、目录为 `/ (root)`。
-3. 在 **Custom domain** 填入 `1lywmpokzfs.cn` 并保存。
+3. 在 **Custom domain** 填入 `lywmpokzfs.cn` 并保存。
 4. DNS 生效后，勾选 **Enforce HTTPS**。
 
 ### 阿里云 DNS
