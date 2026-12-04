@@ -279,7 +279,7 @@ h2 { margin: 0 0 14px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.2; le
 .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 1020px) {
+@media (max-width: 1080px) {
   .hero-grid, .mobile-grid, .download-grid, .faq-wrap { grid-template-columns: 1fr; }
   .browser { transform: none; }
   .cards { grid-template-columns: repeat(2, 1fr); }
@@ -289,13 +289,19 @@ h2 { margin: 0 0 14px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.2; le
   .phone { margin-top: 8px; }
   .faq-wrap .section-head { margin-bottom: 8px; }
 }
-@media (max-width: 720px) {
-  .wrap { width: calc(100% - 36px); }
+@media (max-width: 860px) {
   .nav { position: absolute; top: 68px; left: 0; right: 0; display: none; flex-direction: column; gap: 0; background: #fff; border-bottom: 1px solid var(--line); padding: 8px 18px 16px; }
   .nav.is-open { display: flex; }
   .nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
   .nav-toggle { display: inline-grid; }
   .header-actions .btn-sm { display: none; }
+}
+@media (max-width: 800px) {
+  .release-table { min-width: 700px; font-size: 13.5px; }
+  .release-table th, .release-table td { padding: 11px 12px; }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 36px); }
   .cards, .shots, .steps, .req-grid, .facts-inner { grid-template-columns: 1fr; }
   .shot-wide { grid-column: auto; }
   .hero { padding-top: 40px; }
@@ -305,6 +311,9 @@ h2 { margin: 0 0 14px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.2; le
   .dl-sha { grid-template-columns: auto 1fr; }
   .dl-sha .copy-btn { grid-column: 2; justify-self: start; }
   .reveal { opacity: 1; transform: none; transition: none; }
+}
+@media (max-width: 340px) {
+  .hero h1 { font-size: 28px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
